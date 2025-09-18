@@ -1,0 +1,5 @@
+- [x] Replace getCSVFiles with fetch call to ${API_BASE_URL}/files
+- [x] Replace getCSVData with fetch call to ${API_BASE_URL}/files/${fileId}/data with query params
+- [x] Replace getCountries with fetch call to ${API_BASE_URL}/files/${fileId}/countries
+- [x] Add error handling for fetch requests
+- [x] Remove getMockData private method
